@@ -6,7 +6,7 @@ Nosso projeto tem como objetivo desenvolver um aplicativo prático e intuitivo p
 
 ---
 
-## 👥 Equipe de Desenvolvimento
+## 👥GRUPO DISCIPLINA (Equipe de Desenvolvimento)
 
 * **Matheus Eduardo Campos Rocca** – RA: `10737308`
 * **Paulo M. O. Gomes** – RA: `10437402`
