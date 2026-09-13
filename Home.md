@@ -10,7 +10,7 @@ Nosso projeto tem como objetivo desenvolver um aplicativo prático e intuitivo p
 
 * **Matheus Eduardo Campos Rocca** – RA: `10737308`
 * **Paulo M. O. Gomes** – RA: `10437402`
-
+* **Pedro Zangari Faria** - RA: `10736900`
 ---
 
 ## 🔗 Recursos e Apresentação
