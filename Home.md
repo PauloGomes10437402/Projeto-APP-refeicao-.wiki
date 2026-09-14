@@ -47,6 +47,6 @@ As classes abaixo foram levantadas a partir da análise das 7 telas do protótip
 
 
 * 🎥 **Vídeo de Explicação da entrega 1**
- 
+ https://youtu.be/AQdQiqniNNA
 
 ---
