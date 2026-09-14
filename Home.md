@@ -17,9 +17,13 @@ Nosso projeto tem como objetivo desenvolver um aplicativo prático e intuitivo p
 
 * 🎨 **Protótipo e Sequência de Telas (UI/UX):**
   https://www.figma.com/make/N4zXhDnS386CM1nCppXbEi/Minha-Refeição-App-UI-UX?code-node-id=0-6&p=f&t=4IPSwoYeDzUFjhr8-0&fullscreen=1
+<img width="976" height="549" alt="imagem_2026-09-13_210133935" src="https://github.com/user-attachments/assets/21c3aaa8-aeac-42ac-b8f0-5af50d7396ea" />
+
+
+
+
 
 * 🎥 **Vídeo de Explicação da entrega 1**
  
-<img width="975" height="545" alt="imagem_2026-09-13_210009212" src="https://github.com/user-attachments/assets/761bcdec-a52f-4062-b591-776140395afa" />
 
 ---
