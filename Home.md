@@ -49,5 +49,8 @@ As classes abaixo foram levantadas a partir da análise das 7 telas do protótip
 * 🎥 **Vídeo de Explicação da entrega 1**
  https://youtu.be/AQdQiqniNNA
 
-📐 **Diagrama de Classes:** [[Diagrama de Classes do Domínio]]
+📐 **Diagrama de Classes (N1):** [[Diagrama de Classes do Domínio]]
+
+📊 **Entrega 3 (N2) – Diagramas de Sequência e Diagramas de Classes de Projeto:** [Acessar a Entrega 3](Entrega-3-%E2%80%90-Diagramas-de-Sequencia-e-Classes-de-Projeto)
+
 ---
