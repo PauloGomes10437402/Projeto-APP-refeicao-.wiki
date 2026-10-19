@@ -260,4 +260,4 @@ classDiagram
 
 </details>
 
-[Voltar ao índice](Entrega-3-Diagramas-de-Sequencia-e-Classes-de-Projeto)
+[⬅️ Voltar ao índice da Entrega 3](Entrega-3-%E2%80%90-Diagramas-de-Sequencia-e-Classes-de-Projeto)
