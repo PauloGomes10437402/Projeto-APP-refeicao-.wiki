@@ -8,11 +8,11 @@ Os diagramas partem do [[Diagrama de Classes do Domínio]] da N1 e das 7 telas d
 
 | Etapa | Passos | Telas | Fluxo alternativo | Página |
 |---|---|---|---|---|
-| 1 | 1 a 5 | Tela 1 (Login) e Tela 2 (Planos) | FA1 - Código de confirmação inválido | [Login por SMS e apresentação dos planos](Entrega-3-Etapa-1) |
-| 2 | 6 a 9 | Tela 2 (Planos) e Tela 3 (Preferências) | - | [Seleção do plano e da preferência alimentar](Entrega-3-Etapa-2) |
-| 3 | 10 a 18 | Tela 4 (Cardápio) | FA2 - Quantidade de refeições incompatível com o plano | [Montagem do pedido no cardápio](Entrega-3-Etapa-3) |
-| 4 | 19 a 23 | Tela 5 (Resumo e Endereço) | - | [Resumo do pedido e endereço de entrega](Entrega-3-Etapa-4) |
-| 5 | 24 a 32 | Tela 6 (Pagamento) e Tela 7 (Sucesso) | FA3 - Pagamento não autorizado | [Pagamento, ativação e protocolo](Entrega-3-Etapa-5) |
+| 1 | 1 a 5 | Tela 1 (Login) e Tela 2 (Planos) | FA1 - Código de confirmação inválido | [Login por SMS e apresentação dos planos](Entrega-3-%E2%80%90-Etapa-1) |
+| 2 | 6 a 9 | Tela 2 (Planos) e Tela 3 (Preferências) | - | [Seleção do plano e da preferência alimentar](Entrega-3-%E2%80%90-Etapa-2) |
+| 3 | 10 a 18 | Tela 4 (Cardápio) | FA2 - Quantidade de refeições incompatível com o plano | [Montagem do pedido no cardápio](Entrega-3-%E2%80%90-Etapa-3) |
+| 4 | 19 a 23 | Tela 5 (Resumo e Endereço) | - | [Resumo do pedido e endereço de entrega](Entrega-3-%E2%80%90-Etapa-4) |
+| 5 | 24 a 32 | Tela 6 (Pagamento) e Tela 7 (Sucesso) | FA3 - Pagamento não autorizado | [Pagamento, ativação e protocolo](Entrega-3-%E2%80%90-Etapa-5) |
 
 ## Cenário de uso: Assinar Plano de Refeições
 
