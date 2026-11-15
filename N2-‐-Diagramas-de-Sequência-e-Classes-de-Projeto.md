@@ -1,18 +1,22 @@
+[🏠 Home](Home) › **N2**
+
+# N2 – Diagramas de Sequência e Classes de Projeto
+
 **Integrantes:** Matheus Eduardo Campos Rocca (RA 10737308) · Paulo M. O. Gomes (RA 10437402) · Pedro Zangari Faria (RA 10736900)
 
 **Cenário de uso:** Assinar Plano de Refeições. **Ator principal:** Assinante. **Ator secundário:** Operadora de Cartão de Crédito.
 
-Os diagramas partem do [[Diagrama de Classes do Domínio]] da N1 e das 7 telas do protótipo. O cenário tem 32 passos e três fluxos alternativos; para os diagramas ficarem legíveis, ele foi dividido em cinco etapas, na ordem dos passos e das telas. Cada etapa tem o seu diagrama de sequência e o diagrama de classes de projeto correspondente. No fim há o diagrama de classes de projeto consolidado.
+Os diagramas partem do [Diagrama de Classes do Domínio](N1-%E2%80%90-Diagrama-de-Classes-do-Dom%C3%ADnio) da N1 e das 7 telas do protótipo. O cenário tem 32 passos e três fluxos alternativos; para os diagramas ficarem legíveis, ele foi dividido em cinco etapas, na ordem dos passos e das telas. Cada etapa tem o seu diagrama de sequência e o diagrama de classes de projeto correspondente. No fim há o diagrama de classes de projeto consolidado.
 
 ## Etapas
 
 | Etapa | Passos | Telas | Fluxo alternativo | Página |
 |---|---|---|---|---|
-| 1 | 1 a 5 | Tela 1 (Login) e Tela 2 (Planos) | FA1 - Código de confirmação inválido | [Login por SMS e apresentação dos planos](Entrega-3-%E2%80%90-Etapa-1) |
-| 2 | 6 a 9 | Tela 2 (Planos) e Tela 3 (Preferências) | - | [Seleção do plano e da preferência alimentar](Entrega-3-%E2%80%90-Etapa-2) |
-| 3 | 10 a 18 | Tela 4 (Cardápio) | FA2 - Quantidade de refeições incompatível com o plano | [Montagem do pedido no cardápio](Entrega-3-%E2%80%90-Etapa-3) |
-| 4 | 19 a 23 | Tela 5 (Resumo e Endereço) | - | [Resumo do pedido e endereço de entrega](Entrega-3-%E2%80%90-Etapa-4) |
-| 5 | 24 a 32 | Tela 6 (Pagamento) e Tela 7 (Sucesso) | FA3 - Pagamento não autorizado | [Pagamento, ativação e protocolo](Entrega-3-%E2%80%90-Etapa-5) |
+| 1 | 1 a 5 | Tela 1 (Login) e Tela 2 (Planos) | FA1 - Código de confirmação inválido | [Login por SMS e apresentação dos planos](N2-%E2%80%90-Etapa-1) |
+| 2 | 6 a 9 | Tela 2 (Planos) e Tela 3 (Preferências) | - | [Seleção do plano e da preferência alimentar](N2-%E2%80%90-Etapa-2) |
+| 3 | 10 a 18 | Tela 4 (Cardápio) | FA2 - Quantidade de refeições incompatível com o plano | [Montagem do pedido no cardápio](N2-%E2%80%90-Etapa-3) |
+| 4 | 19 a 23 | Tela 5 (Resumo e Endereço) | - | [Resumo do pedido e endereço de entrega](N2-%E2%80%90-Etapa-4) |
+| 5 | 24 a 32 | Tela 6 (Pagamento) e Tela 7 (Sucesso) | FA3 - Pagamento não autorizado | [Pagamento, ativação e protocolo](N2-%E2%80%90-Etapa-5) |
 
 ## Cenário de uso: Assinar Plano de Refeições
 
@@ -450,3 +454,7 @@ classDiagram
 ```
 
 </details>
+
+---
+
+[⬅️ N1 – Diagrama de Classes do Domínio](N1-%E2%80%90-Diagrama-de-Classes-do-Dom%C3%ADnio) · [🏠 Home](Home) · [Etapa 1 ➡️](N2-%E2%80%90-Etapa-1)
