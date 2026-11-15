@@ -13,6 +13,3 @@
 * [Etapa 3: Montagem do pedido no cardápio](N2-%E2%80%90-Etapa-3)
 * [Etapa 4: Resumo do pedido e endereço de entrega](N2-%E2%80%90-Etapa-4)
 * [Etapa 5: Pagamento, ativação e protocolo](N2-%E2%80%90-Etapa-5)
-
-**☕ N3 · Implementação em Java**
-* *Em andamento*
