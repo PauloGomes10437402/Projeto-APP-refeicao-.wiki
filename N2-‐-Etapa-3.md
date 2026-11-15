@@ -1,3 +1,5 @@
+[🏠 Home](Home) › [N2](N2-%E2%80%90-Diagramas-de-Sequ%C3%AAncia-e-Classes-de-Projeto) › **Etapa 3**
+
 # Etapa 3 - Montagem do pedido no cardápio
 
 **Caso de uso:** Assinar Plano de Refeições  
@@ -260,4 +262,6 @@ classDiagram
 
 </details>
 
-[⬅️ Voltar ao índice da Entrega 3](Entrega-3-%E2%80%90-Diagramas-de-Sequencia-e-Classes-de-Projeto)
+---
+
+[⬅️ Etapa 2](N2-%E2%80%90-Etapa-2) · [📊 Índice da N2](N2-%E2%80%90-Diagramas-de-Sequ%C3%AAncia-e-Classes-de-Projeto) · [Etapa 4 ➡️](N2-%E2%80%90-Etapa-4)
