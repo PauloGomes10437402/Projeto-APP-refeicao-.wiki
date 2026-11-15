@@ -1,3 +1,5 @@
+[🏠 Home](Home) › [N1](N1-%E2%80%90-Classes-Candidatas) › **Diagrama de Classes do Domínio**
+
 # N1 – Diagrama de Classes (MARMITAPP)
 
 **Integrantes:** Matheus Eduardo Campos Rocca (RA 10737308) · Paulo M. O. Gomes (RA 10437402) · Pedro Zangari Faria (RA 10736900)
@@ -173,3 +175,7 @@ classDiagram
 | 10 | Assinante | 1 | possui ▶ | 1..* | EnderecoEntrega | Agregação | O assinante pode cadastrar mais de um endereço. |
 | 11 | Pedido | 0..* | é entregue em ▶ | 1 | EnderecoEntrega | Associação | Cada pedido tem um endereço de entrega. |
 | 12 | Assinatura | 1 | é paga por ▶ | 1..* | PagamentoCartao | Associação | Pode haver várias tentativas/cobranças por assinatura. |
+
+---
+
+[⬅️ N1 – Classes Candidatas](N1-%E2%80%90-Classes-Candidatas) · [🏠 Home](Home) · [N2 – Sequência e Classes de Projeto ➡️](N2-%E2%80%90-Diagramas-de-Sequ%C3%AAncia-e-Classes-de-Projeto)
