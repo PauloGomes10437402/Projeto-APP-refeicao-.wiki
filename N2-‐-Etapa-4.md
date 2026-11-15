@@ -1,3 +1,5 @@
+[🏠 Home](Home) › [N2](N2-%E2%80%90-Diagramas-de-Sequ%C3%AAncia-e-Classes-de-Projeto) › **Etapa 4**
+
 # Etapa 4 - Resumo do pedido e endereço de entrega
 
 **Caso de uso:** Assinar Plano de Refeições  
@@ -187,4 +189,6 @@ classDiagram
 
 </details>
 
-[⬅️ Voltar ao índice da Entrega 3](Entrega-3-%E2%80%90-Diagramas-de-Sequencia-e-Classes-de-Projeto)
+---
+
+[⬅️ Etapa 3](N2-%E2%80%90-Etapa-3) · [📊 Índice da N2](N2-%E2%80%90-Diagramas-de-Sequ%C3%AAncia-e-Classes-de-Projeto) · [Etapa 5 ➡️](N2-%E2%80%90-Etapa-5)
