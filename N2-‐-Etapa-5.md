@@ -1,3 +1,5 @@
+[🏠 Home](Home) › [N2](N2-%E2%80%90-Diagramas-de-Sequ%C3%AAncia-e-Classes-de-Projeto) › **Etapa 5**
+
 # Etapa 5 - Pagamento, ativação e protocolo
 
 **Caso de uso:** Assinar Plano de Refeições  
@@ -255,4 +257,6 @@ classDiagram
 
 </details>
 
-[⬅️ Voltar ao índice da Entrega 3](Entrega-3-%E2%80%90-Diagramas-de-Sequencia-e-Classes-de-Projeto)
+---
+
+[⬅️ Etapa 4](N2-%E2%80%90-Etapa-4) · [📊 Índice da N2](N2-%E2%80%90-Diagramas-de-Sequ%C3%AAncia-e-Classes-de-Projeto) · [🏠 Home](Home)
