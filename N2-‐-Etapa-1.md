@@ -32,7 +32,7 @@ O Assinante informa o celular e recebe por SMS o PIN de 4 dígitos (CodigoVerifi
 
 ## Diagrama de sequência
 
-<img width="3168" height="2554" alt="ds1" src="https://github.com/user-attachments/assets/5f218ac3-1845-4a19-8742-18785847312a" />
+<img alt="ds1" src="https://github.com/user-attachments/assets/5f218ac3-1845-4a19-8742-18785847312a" />
 
 
 
@@ -40,7 +40,7 @@ O Assinante informa o celular e recebe por SMS o PIN de 4 dígitos (CodigoVerifi
 
 Classes com borda vermelha são as classes novas de projeto (Fronteira, Controle, Coleção, Processador). As azuis vêm do diagrama de domínio.
 
-<img width="3122" height="2900" alt="dcp1" src="https://github.com/user-attachments/assets/f2c1ddcf-683f-4ffe-8816-f740cc72aa73" />
+<img alt="dcp1" src="https://github.com/user-attachments/assets/f2c1ddcf-683f-4ffe-8816-f740cc72aa73" />
 
 ## Mapeamento das mensagens para as classes
 
