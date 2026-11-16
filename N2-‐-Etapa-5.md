@@ -33,13 +33,13 @@ O Assinante informa o cartão (crédito ou débito) e a Operadora autoriza. O Pa
 
 ## Diagrama de sequência
 
-<img width="3168" height="1546" alt="ds5" src="https://github.com/user-attachments/assets/4efc6c99-3346-42ff-b074-560bdc201fc1" />
+<img alt="ds5" src="https://github.com/user-attachments/assets/4efc6c99-3346-42ff-b074-560bdc201fc1" />
 
 ## Diagrama de classes de projeto
 
 Classes com borda vermelha são as classes novas de projeto (Fronteira, Controle, Coleção, Processador). As azuis vêm do diagrama de domínio.
 
-<img width="3168" height="2536" alt="dcp5" src="https://github.com/user-attachments/assets/db1a7573-42b5-4fee-b37b-5061676dda5b" />
+<img alt="dcp5" src="https://github.com/user-attachments/assets/db1a7573-42b5-4fee-b37b-5061676dda5b" />
 
 ## Mapeamento das mensagens para as classes
 
