@@ -34,13 +34,13 @@ Em cada aba (Pratos Principais, Acompanhamentos, Sobremesas) o sistema mostra as
 
 ## Diagrama de sequência
 
-<img width="3168" height="2380" alt="ds3" src="https://github.com/user-attachments/assets/ad033fc7-44cb-4f13-8ea5-1364d6d2756d" />
+<img alt="ds3" src="https://github.com/user-attachments/assets/ad033fc7-44cb-4f13-8ea5-1364d6d2756d" />
 
 ## Diagrama de classes de projeto
 
 Classes com borda vermelha são as classes novas de projeto (Fronteira, Controle, Coleção, Processador). As azuis vêm do diagrama de domínio.
 
-<img width="3168" height="3086" alt="dcp3" src="https://github.com/user-attachments/assets/d9e5a3b6-fa18-4f0d-babf-406707c87053" />
+<img alt="dcp3" src="https://github.com/user-attachments/assets/d9e5a3b6-fa18-4f0d-babf-406707c87053" />
 
 ## Mapeamento das mensagens para as classes
 
