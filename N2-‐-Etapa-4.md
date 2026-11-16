@@ -30,13 +30,17 @@ O sistema apresenta a composição do pedido. O Assinante confirma o endereço, 
 
 ## Diagrama de sequência
 
-<img alt="ds4" src="https://github.com/user-attachments/assets/7ae7e5d4-b43f-4021-b07c-7017ff72db52" />
+<a href="https://github.com/user-attachments/assets/7ae7e5d4-b43f-4021-b07c-7017ff72db52" target="_blank"><img alt="ds4" src="https://github.com/user-attachments/assets/7ae7e5d4-b43f-4021-b07c-7017ff72db52" /></a>
+
+*🔍 Clique na imagem para abrir em tamanho real.*
 
 ## Diagrama de classes de projeto
 
 Classes com borda vermelha são as classes novas de projeto (Fronteira, Controle, Coleção, Processador). As azuis vêm do diagrama de domínio.
 
-<img alt="dcp4" src="https://github.com/user-attachments/assets/b2b38f7d-9958-457d-800f-b29d57afb39c" />
+<a href="https://github.com/user-attachments/assets/b2b38f7d-9958-457d-800f-b29d57afb39c" target="_blank"><img alt="dcp4" src="https://github.com/user-attachments/assets/b2b38f7d-9958-457d-800f-b29d57afb39c" /></a>
+
+*🔍 Clique na imagem para abrir em tamanho real.*
 
 ## Mapeamento das mensagens para as classes
 
