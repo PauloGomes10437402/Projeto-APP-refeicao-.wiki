@@ -34,13 +34,13 @@ O Assinante escolhe o plano: a Assinatura e o primeiro Pedido são criados. Depo
 
 ## Diagrama de sequência
 
-<img width="3168" height="1000" alt="ds2" src="https://github.com/user-attachments/assets/9e796c8f-35e2-4eeb-9c1d-f5ae3094a6cf" />
+<img alt="ds2" src="https://github.com/user-attachments/assets/9e796c8f-35e2-4eeb-9c1d-f5ae3094a6cf" />
 
 ## Diagrama de classes de projeto
 
 Classes com borda vermelha são as classes novas de projeto (Fronteira, Controle, Coleção, Processador). As azuis vêm do diagrama de domínio.
 
-<img width="3168" height="2772" alt="dcp2" src="https://github.com/user-attachments/assets/af1c2cb8-1fcb-48ef-9925-65538dd6b837" />
+<img alt="dcp2" src="https://github.com/user-attachments/assets/af1c2cb8-1fcb-48ef-9925-65538dd6b837" />
 
 ## Mapeamento das mensagens para as classes
 
