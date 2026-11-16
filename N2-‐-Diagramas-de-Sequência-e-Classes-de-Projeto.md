@@ -146,7 +146,9 @@ Entre `Pedido` e `ItemPedido` entrou a coleção `ColecaoItensPedido`, que mant�
 
 ## Diagrama de classes de projeto consolidado
 
-<img alt="dcp_completo" src="https://github.com/user-attachments/assets/dad7b970-52a4-448f-9cb6-121152a74555" />
+<a href="https://github.com/user-attachments/assets/dad7b970-52a4-448f-9cb6-121152a74555" target="_blank"><img alt="dcp_completo" src="https://github.com/user-attachments/assets/dad7b970-52a4-448f-9cb6-121152a74555" /></a>
+
+*🔍 Clique na imagem para abrir em tamanho real.*
 
 <details><summary>Código-fonte Mermaid</summary>
 
